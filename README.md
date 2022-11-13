@@ -15,10 +15,10 @@ $ yarn test
 
 ## Deploying
 
-Deploy to Kovan:
+Deploy to Goerli:
 
 ```bash
-$ yarn deploy:kovan
+$ yarn deploy:goerli
 ```
 
 ## Mainnet deploy instructions
